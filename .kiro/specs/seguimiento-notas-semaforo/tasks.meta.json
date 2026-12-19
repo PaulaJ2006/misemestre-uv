@@ -1,0 +1,281 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Configurar el proyecto": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712460398
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712722765
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712864925
+      }
+    ],
+    "2.1 Implementar `redondear2`, `notaAcumulada`, `porcentajeRestante` y `esCompleta`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712462566
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712870830
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712965577
+      }
+    ],
+    "2.3 Implementar `calcularEstado`, `mensajeEstado` y `semaforo`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712463490
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712974100
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713010004
+      }
+    ],
+    "2.7 Implementar `promedioSemestre`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712463858
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713027922
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713052476
+      }
+    ],
+    "2.9 Implementar `validarMateria` y `validarEvaluacion`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712464171
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712872901
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712966764
+      }
+    ],
+    "2.12 Escribir las pruebas unitarias de ejemplos y casos borde en `src/lib/grades.test.js`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712464517
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713057894
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713151280
+      }
+    ],
+    "3.1 Implementar `load` y `save`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712464808
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712875395
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712967674
+      }
+    ],
+    "3.4 Escribir las pruebas de ejemplo en `src/lib/storage.test.js` con localStorage simulado": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712465672
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797712977174
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713010788
+      }
+    ],
+    "4. Checkpoint: lógica y persistencia": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712466224
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713167356
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713192730
+      }
+    ],
+    "5.1 Crear `TrafficLight` y `SemesterSummary`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712466767
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713199284
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713263424
+      }
+    ],
+    "5.2 Crear `SubjectForm` para crear y editar materias": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712467240
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713201625
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713264180
+      }
+    ],
+    "5.3 Crear `EvaluationForm` para crear y editar evaluaciones": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712467651
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713203701
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713265075
+      }
+    ],
+    "5.4 Crear `SubjectCard`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712467974
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713270966
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713316081
+      }
+    ],
+    "5.5 Integrar todo en `App.jsx`": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712468236
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713321540
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713375080
+      }
+    ],
+    "6. Checkpoint final": [
+      {
+        "executionId": "f02551a0-2748-493a-8652-761bffdb77ed",
+        "chatSessionId": "sess_2b7697c3-1459-4d64-8978-34ea5a36758f",
+        "timestamp": 1797712468496
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713381810
+      },
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713404931
+      }
+    ],
+    "3. Implementar la persistencia en `src/lib/storage.js`": [
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713011514
+      }
+    ],
+    "2. Implementar la lógica de cálculo y validación en `src/lib/grades.js`": [
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713152036
+      }
+    ],
+    "5. Implementar la interfaz en `src/components/` y `src/App.jsx`": [
+      {
+        "executionId": "b0bb0b8f-27b0-4834-aaf9-13698d932ed3",
+        "chatSessionId": "sess_b33e7825-661b-46ca-a8b9-373b565135e6",
+        "timestamp": 1797713377768
+      }
+    ]
+  }
+}
