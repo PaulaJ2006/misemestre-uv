@@ -58,7 +58,10 @@ export default function App() {
 
   return (
     <main>
-      <h1>MiSemestre UV</h1>
+      <header className="app-header">
+        <h1>MiSemestre UV 🎓</h1>
+        <p>Lleva el control de tus notas y sabe cuánto necesitas para aprobar.</p>
+      </header>
       {errorGuardado && (
         <p className="save-warning" role="alert">
           No se pudieron guardar los cambios en este navegador. Tus datos se perderán al cerrar

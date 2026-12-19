@@ -68,14 +68,22 @@ export default function SubjectCard({
             <TrafficLight color={semaforo(materia)} />
           </header>
           <dl>
-            <dt>Créditos</dt>
-            <dd>{materia.creditos}</dd>
-            <dt>Meta</dt>
-            <dd>{Number(materia.notaMeta).toFixed(2)}</dd>
-            <dt>Nota acumulada</dt>
-            <dd>{acumulada.toFixed(2)}</dd>
-            <dt>Porcentaje restante</dt>
-            <dd>{restante.toFixed(2)}%</dd>
+            <div>
+              <dt>Créditos</dt>
+              <dd>{materia.creditos}</dd>
+            </div>
+            <div>
+              <dt>Meta</dt>
+              <dd>{Number(materia.notaMeta).toFixed(2)}</dd>
+            </div>
+            <div>
+              <dt>Nota acumulada</dt>
+              <dd>{acumulada.toFixed(2)}</dd>
+            </div>
+            <div>
+              <dt>Porcentaje restante</dt>
+              <dd>{restante.toFixed(2)}%</dd>
+            </div>
           </dl>
           <p className="needed-grade">
             {estado.estado === 'posible' ? `Nota necesaria: ${mensaje}` : mensaje}

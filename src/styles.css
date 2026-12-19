@@ -1,0 +1,333 @@
+:root {
+  --primary: #c8102e;
+  --primary-dark: #a30d25;
+  --green: #2e7d32;
+  --yellow: #f9a825;
+  --red: #c62828;
+  --bg: #f5f6f8;
+  --text: #1f2933;
+  --muted: #6b7280;
+  --border: #d5d9e0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0 0 0.5rem;
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+h4 {
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+/* Encabezado */
+.app-header {
+  background: var(--primary);
+  color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.25rem;
+}
+
+.app-header h1 {
+  font-size: 1.85rem;
+  margin: 0;
+}
+
+.app-header p {
+  margin: 0.25rem 0 0;
+  opacity: 0.9;
+}
+
+/* Aviso de guardado */
+.save-warning {
+  background: #fff4e5;
+  border: 1px solid var(--yellow);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+}
+
+/* Resumen del semestre */
+.semester-summary {
+  background: #fff;
+  border-top: 4px solid var(--primary);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.semester-summary h2 {
+  color: var(--primary);
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.semester-summary p {
+  margin: 0;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+/* Tarjetas */
+.subject-form,
+.subject-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 1.25rem;
+  margin: 1rem 0;
+}
+
+.subject-card {
+  border-left: 8px solid var(--border);
+}
+
+.subject-card:has(.traffic-light--verde) {
+  border-left-color: var(--green);
+}
+
+.subject-card:has(.traffic-light--amarillo) {
+  border-left-color: var(--yellow);
+}
+
+.subject-card:has(.traffic-light--rojo) {
+  border-left-color: var(--red);
+}
+
+.subject-card > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.subject-card > header h3 {
+  margin: 0;
+}
+
+/* Semáforo como pastilla */
+.traffic-light {
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.traffic-light > span[aria-hidden='true'] {
+  display: none !important;
+}
+
+.traffic-light--verde {
+  background: var(--green);
+}
+
+.traffic-light--amarillo {
+  background: var(--yellow);
+  color: #1f2933;
+}
+
+.traffic-light--rojo {
+  background: var(--red);
+}
+
+/* Mini-estadísticas */
+.subject-card dl {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+}
+
+.subject-card dl > div {
+  background: var(--bg);
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+}
+
+.subject-card dt {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.subject-card dd {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.needed-grade {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0.5rem 0 1rem;
+}
+
+/* Formularios */
+.field,
+form > div:not(.form-actions) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.85rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  background: #fff;
+}
+
+input:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+  border-color: var(--primary);
+}
+
+input[aria-invalid='true'] {
+  border-color: var(--red);
+}
+
+small {
+  color: var(--muted);
+}
+
+.field-error,
+form p[role='alert'] {
+  color: var(--red);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.form-actions,
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Botones */
+button {
+  background: var(--primary);
+  color: #fff;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--primary-dark);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+/* Botones de eliminar: estilo secundario en rojo */
+.card-actions button:last-child,
+.subject-card li button:nth-of-type(2) {
+  background: #fff;
+  color: var(--red);
+  border-color: var(--red);
+}
+
+.card-actions button:last-child:hover,
+.subject-card li button:nth-of-type(2):hover {
+  background: #fdecec;
+}
+
+/* Evaluaciones */
+.subject-card ul {
+  list-style: none;
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+
+.subject-card li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.subject-card li > span {
+  flex: 1 1 200px;
+}
+
+.subject-card li form {
+  width: 100%;
+}
+
+.subject-card li button {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .subject-card dl {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+}
